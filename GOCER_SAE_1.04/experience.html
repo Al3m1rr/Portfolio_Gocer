@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gocer Atakan - Expérience</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header class="site-header">
+    <div class="container">
+      <img src="all_images/atakan.jpg" alt="Photo de profil" class="photo">
+      <h1>Gocer Atakan</h1>
+      <h2>Mon expérience professionnelle</h2>
+      <p>Découvrez mon stage et mes missions lors de mon stage chez Orange Cyberdefense</p>
+    </div>
+  </header>
+
+  
+  <nav class="site-nav">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="lycee.html">Formation Lycée</a></li>
+      <li><a href="universite.html">Formation Université</a></li>
+      <li><a href="https://www.notredamevalenciennes.fr/">Diplômes</a></li>
+      <li><a href="experience.html">Expérience</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  
+  <main class="experience-container">
+
+    
+    <div class="experience-block">
+      <img src="all_images/image_orange.jpeg" alt="Image Atakan chez Orange Cyberdefense" class="clickable-img">
+      <div class="experience-text">
+        <h3>Mon arrivée chez Orange Cyberdefense</h3>
+        <p>Lors de ma terminale en lycée général, j’avais déjà une forte envie de m’orienter vers la cybersécurité. 
+        J’en ai parlé à mes professeurs pour savoir s’il était possible de réaliser un stage dans ce domaine, ce qui n’est pas très courant dans un parcours général. 
+        Voyant ma motivation, ils ont accepté ma demande. Ensuite, j’ai discuté avec un membre de ma famille travaillant chez Orange Cyberdefense pour savoir
+         s’il serait possible de faire un stage pendant les vacances de décembre. 
+        Grâce à cette opportunité, j’ai pu découvrir le monde de l’entreprise et comprendre le quotidien d’un professionnel de la cybersécurité. 
+        L’image illustre mon tout <strong>premier jour et ma première heure dans l’entreprise</strong>, située à Massy, en Ile-de-France.</p>
+      </div>
+    </div>
+
+    
+    <div class="experience-block">
+      <div class="experience-images">
+        <img src="all_images/image_orange2.jpeg" alt="Image Configuration entre 2 PC" class="clickable-img">
+        <img src="all_images/image_orange3.jpeg" alt="Schéma Réseau" class="clickable-img">
+      </div>
+      <div class="experience-text">
+        <h3>Ma première Mission !</h3>
+        <p>Pendant ma mission chez Orange, je devais configurer un routeur servant d’interconnexion entre deux réseaux distincts. 
+          Le routeur possédait deux ports : l’un dans le réseau 192.168.1.0/24, l’autre dans le réseau 172.18.1.0/24.
+           Ma tâche consistait d’abord à attribuer les bonnes adresses IP aux interfaces du routeur, 
+           puis à mettre en place le routage permettant aux machines des deux réseaux de communiquer entre elles.
+            J’ai ensuite vérifié la connectivité en effectuant des tests de ping entre plusieurs postes, par exemple entre 192.168.1.10 et 172.18.1.2.
+             L’objectif global était d’assurer une liaison fonctionnelle et stable entre ces deux sous-réseaux.
+              Ce travail m’a permis de comprendre la configuration d’un routeur, la gestion des plans d’adressage,
+               ainsi que les étapes de validation nécessaires pour garantir le bon fonctionnement d’une interconnexion réseau.</p>
+      </div>
+    </div>
+
+    
+    <div class="experience-block">
+      <div class="experience-images">
+        <img src="all_images/image_orange4.jpeg" alt="Schéma Réseau" class="clickable-img">
+        <img src="all_images/image_orange5.jpeg" alt="Configuration du Matériel" class="clickable-img">
+      </div>
+      <div class="experience-text">
+        <h3>Mon aventure Fortinet</h3>
+        <p>Par la suite, je devais faire communiquer plusieurs réseaux différents en utilisant deux routeurs Fortinet.
+           J’ai commencé par configurer les ports avec les bonnes adresses IP pour chaque sous-réseau,
+            puis j’ai ajouté les routes statiques pour que chaque routeur sache comment atteindre le reste du réseau.
+              Ensuite, j’ai dû créer une VIP qui redirigeait l’adresse 4.4.4.4 vers 2.2.2.1, et pour que tout fonctionne,
+               j’ai configuré les différentes policy firewall : autoriser le trafic entre les interfaces, gérer le sens du flux, et permettre le passage via la VIP.
+                J’ai donc manipulé plusieurs types de politiques : celles pour l’accès entre réseaux internes, celles pour la VIP,
+                 et parfois même celles avec ou sans NAT selon les besoins.
+                  Le test final consistait à faire un ping depuis 1.1.1.1 vers 4.4.4.4, ce qui devait en réalité atteindre 2.2.2.1 grâce à la redirection.
+                    En quelque sorte, ma mission était de mettre en place le routage, la VIP et toute la partie firewall policy pour assurer que tout le trafic circule correctement
+                     entre les deux Fortinet.</p>
+      </div>
+    </div>
+
+    
+    <div class="experience-block">
+      <div class="experience-images">
+        <img src="all_images/lieu_orange.jpg" alt="Lieu du stage" class="clickable-img">
+        <a href="https://www.google.fr/maps/@48.7264955,2.2644384,3a,75y,243.88h,97.78t/data=!3m7!1e1!3m5!1sU6_6qGae0_Q-ysHvdBaXdA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-7.782194660227702%26panoid%3DU6_6qGae0_Q-ysHvdBaXdA%26yaw%3D243.87701625522615!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-box">
+          📍 Localisation de L'Entreprise 📍
+        </a>
+      </div>
+      <div class="experience-text">
+        <h3>Ce que j'en tire</h3>
+        <p>Ce stage a été une vraie confirmation pour moi : la cybersécurité est vraiment le domaine dans lequel je veux évoluer.
+           L’ambiance dans l’équipe était top, tout le monde était motivé et super accueillant, ce qui a rendu le quotidien très agréable.
+            J’ai appris énormément, que ce soit sur les aspects techniques ou sur la manière dont se déroule le travail au quotidien.
+             J’ai découvert plein de facettes du métier auxquelles je ne m’attendais pas, et ça m’a ouvert les yeux sur ce que signifie vraiment travailler en sécurité informatique.
+              Travailler en groupe m’a aussi permis d’échanger, de discuter et de voir comment chacun aborde les problèmes différemment.
+               Parler avec les collègues de leurs parcours m’a donné plein d’idées pour mon futur.
+                Cette expérience m’a vraiment motivé et m’a donné encore plus envie de me lancer dans ce domaine.</p>
+      </div>
+    </div>
+
+  </main>
+
+ 
+  <footer>
+    <p>© 2025 Gocer — Étudiant en BUT Réseaux & Télécommunications</p>
+  </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
